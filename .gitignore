@@ -1,0 +1,6 @@
+*.ps1
+openroute/
+Site_V1/
+.gemini/
+node_modules/
+.DS_Store
